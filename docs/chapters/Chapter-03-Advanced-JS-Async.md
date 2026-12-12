@@ -1,4 +1,6 @@
-# Lead / Staff Frontend Engineering Handbook
+---
+title: 2. Advanced JavaScript & Asynchronous Execution
+---
 
 # CHAPTER 3: Advanced JavaScript & Asynchronous Execution
 
