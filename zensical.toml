@@ -11,7 +11,11 @@ features = [
   "navigation.expand",
   "navigation.path",
   "navigation.top",
+  "navigation.instant",
+  "navigation.tabs.sticky",
+  "navigation.footer",
   "toc.integrate",
   "search.suggest",
-  "search.highlight"
+  "search.highlight",
+  "toc.follow",
 ]
