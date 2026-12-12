@@ -1,4 +1,6 @@
-# Lead / Staff Frontend Engineering Handbook
+---
+title: 2. Browser Rendering & Event Loop
+---
 
 # CHAPTER 2: Browser Architecture, Rendering Pipeline & Event Loop
 
