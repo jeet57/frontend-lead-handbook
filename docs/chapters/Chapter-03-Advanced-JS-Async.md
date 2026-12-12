@@ -1,5 +1,5 @@
 ---
-title: 2. Advanced JavaScript & Asynchronous Execution
+title: 3. Advanced JavaScript & Asynchronous Execution
 ---
 
 # CHAPTER 3: Advanced JavaScript & Asynchronous Execution
