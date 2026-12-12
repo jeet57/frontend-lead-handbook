@@ -1,4 +1,3 @@
-
 [project]
 site_name = "Frontend Lead Engineering Handbook"
 site_description = "A practical handbook for Lead and Staff Frontend Engineers"
@@ -6,15 +5,10 @@ site_url = "https://jeet57.github.io/frontend-lead-handbook/"
 
 [project.theme]
 features = [
-  "navigation.tabs",
-  "navigation.sections",
-  "navigation.expand",
+  "navigation.instant",
   "navigation.path",
   "navigation.top",
-  "navigation.instant",
-  "navigation.tabs.sticky",
   "navigation.footer",
-  "toc.integrate",
   "search.suggest",
   "search.highlight",
   "toc.follow",
