@@ -1,4 +1,6 @@
-# Lead / Staff Frontend Engineering Handbook
+---
+title: 1. JavaScript Internals
+---
 
 # CHAPTER 1: JavaScript Language Internals & Execution Model
 
