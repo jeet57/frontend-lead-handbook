@@ -1,14 +1,25 @@
+
 # Frontend Lead / Staff Engineer Handbook
 
 Welcome to your engineering study handbook.
 
-This handbook covers JavaScript, browser internals,
-TypeScript, React, frontend architecture, system design,
-performance, Node.js and technical leadership.
+A comprehensive engineering learning resource covering
+JavaScript, browser internals, TypeScript, React,
+frontend architecture, system design, performance,
+Node.js and technical leadership.
 
-## Chapters
+## How to use this handbook
 
-Study each chapter in sequence.
+- Follow chapters in sequential order.
+- Read conceptual explanations and internal diagrams.
+- Understand production-grade examples and trade-offs.
+- Review the English interview explanations.
+- Revisit chapters whenever required.
 
-- [Chapter 1 — JavaScript Internals](chapters/Chapter-01-JS-Internals-Corrected.md)
-- [Chapter 2 — Browser Rendering & Event Loop](chapters/Chapter-02-Browser-Rendering-EventLoop-Corrected.md)
+## Study Guidelines
+
+This handbook is designed for experienced frontend
+engineers preparing for Lead and Staff Engineer roles.
+
+Take your time. Focus on understanding internal
+workings, architecture decisions and production scenarios.
