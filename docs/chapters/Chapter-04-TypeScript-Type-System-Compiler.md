@@ -2,7 +2,6 @@
 title: 4. TypeScript: Type System, Compiler & Large-Codebase Engineering
 ---
 
-
 # CHAPTER 4: TypeScript: Type System, Compiler & Large-Codebase Engineering
 
 > **Language rule:** explanations in Hinglish (technical terms in English). **Point 12 ("Senior / Lead / Staff-Level Interview Explanation") of every topic is pure English** so it can be spoken directly in interviews.
