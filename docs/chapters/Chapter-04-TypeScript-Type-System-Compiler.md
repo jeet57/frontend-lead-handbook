@@ -1,5 +1,5 @@
 ---
-title: "4. TypeScript: Type System, Compiler & Large-Codebase Engineering"
+title: "4. TypeScript"
 ---
 
 # CHAPTER 4: TypeScript: Type System, Compiler & Large-Codebase Engineering
