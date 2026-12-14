@@ -1,4 +1,6 @@
-# Lead / Staff Frontend Engineering Handbook
+---
+title: 5.  React Internals: Elements, Fiber, Render/Commit, Reconciliation, Hooks, Effects, Scheduler, Suspense, React 19 & Compiler
+---
 
 # CHAPTER 5: React Internals: Elements, Fiber, Render/Commit, Reconciliation, Hooks, Effects, Scheduler, Suspense, React 19 & Compiler
 
