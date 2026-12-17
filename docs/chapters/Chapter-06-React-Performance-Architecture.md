@@ -1,5 +1,5 @@
 ---
-title: "5. React Performance & Architecture"
+title: "6. React Performance & Architecture"
 ---
 
 # CHAPTER 6: React Performance & Architecture
