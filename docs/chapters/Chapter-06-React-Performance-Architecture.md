@@ -1,8 +1,6 @@
-# Chapter 6 — React Performance & Architecture
-
-> **Navigation:** [Contents](#contents) · [6.1](#t6-1) · [6.2](#t6-2) · [6.3](#t6-3) · [6.4](#t6-4) · [6.5](#t6-5) · [6.6](#t6-6) · [6.7](#t6-7) · [6.8](#t6-8) · [6.9](#t6-9) · [6.10](#t6-10) · [6.11](#t6-11) · [6.12](#t6-12) · [6.13](#t6-13) · [6.14](#t6-14) · [6.15](#t6-15) · [6.16](#t6-16) · [6.17](#t6-17) · [6.18](#t6-18) · [Recap](#recap) · [Verification notes](#verification)
-
-# Lead / Staff Frontend Engineering Handbook
+---
+title: "5. React Performance & Architecture"
+---
 
 # CHAPTER 6: React Performance & Architecture
 
