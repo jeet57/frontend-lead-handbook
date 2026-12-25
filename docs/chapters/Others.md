@@ -4,7 +4,123 @@ Verified live from YouTube on 2026-12-21. Every playlist title and video title b
 
 Watch order = numbering below. Total core videos: ~170 (some skim-only).
 
-## 1. Frontend System Design | Chakde System Design 💪
+## 1. Namaste Javascript(S01+S02)
+
+- **Creator:** 6.1M  
+- **Category:** JS Internals (gap-fill)  
+- **Videos:** 26  
+- **Playlist URL:** https://www.youtube.com/playlist?list=PLxnjbfm5MCHFbRlyVCAqpJFdIzPN_IPID  
+- **Why:** Namaste JS S01+S02 — the foundation under everything else. Start here if fundamentals feel rusty.
+
+<details>
+<summary>Full video list (with direct links) — click to expand</summary>
+
+1. [Namaste JavaScript 🙏 Course - JS Video Tutorials by Akshay Saini](https://www.youtube.com/watch?v=pN6jk0uUrD8)
+2. [How JavaScript Works 🔥& Execution Context | Namaste JavaScript Ep.1](https://www.youtube.com/watch?v=ZvbzSrg0afE)
+3. [How JavaScript Code is executed? ❤️& Call Stack | Namaste JavaScript Ep. 2](https://www.youtube.com/watch?v=iLWTnMzWtj4)
+4. [Hoisting in JavaScript 🔥(variables & functions) | Namaste JavaScript Ep. 3](https://www.youtube.com/watch?v=Fnlnw8uY6jo)
+5. [How functions work in JS ❤️ & Variable Environment | Namaste JavaScript Ep. 4](https://www.youtube.com/watch?v=gSDncyuGw0s)
+6. [SHORTEST JS Program 🔥window & this keyword | Namaste JavaScript Ep. 5](https://www.youtube.com/watch?v=QCRpVw2KXf8)
+7. [undefined vs not defined in JS 🤔 | Namaste JavaScript Ep. 6](https://www.youtube.com/watch?v=B7iF6G3EyIk)
+8. [The Scope Chain, 🔥Scope & Lexical Environment | Namaste JavaScript Ep. 7](https://www.youtube.com/watch?v=uH-tVP8MUs8)
+9. [let & const in JS 🔥Temporal Dead Zone | | Namaste JavaScript Ep. 8](https://www.youtube.com/watch?v=BNC6slYCj50)
+10. [BLOCK SCOPE & Shadowing in JS 🔥| Namaste JavaScript 🙏 Ep. 9](https://www.youtube.com/watch?v=lW_erSjyMeM)
+11. [Closures in JS 🔥 | Namaste JavaScript Episode 10](https://www.youtube.com/watch?v=qikxEIxsXco)
+12. [setTimeout + Closures Interview Question 🔥 | Namaste 🙏 JavaScript Ep. 11](https://www.youtube.com/watch?v=eBTBG4nda2A)
+13. [CRAZY JS INTERVIEW 🤯ft. Closures | Namaste 🙏 JavaScript Ep. 12](https://www.youtube.com/watch?v=t1nFAMws5FI)
+14. [FIRST CLASS FUNCTIONS 🔥ft. Anonymous Functions | Namaste JavaScript Ep. 13](https://www.youtube.com/watch?v=SHINoHxvTso)
+15. [Callback Functions in JS ft. Event Listeners 🔥| Namaste JavaScript Ep. 14](https://www.youtube.com/watch?v=btj35dh3_U8)
+16. [Asynchronous JavaScript & EVENT LOOP from scratch 🔥 | Namaste JavaScript Ep.15](https://www.youtube.com/watch?v=8zKuNo4ay8E)
+17. [JS Engine EXPOSED 🔥 Google's V8 Architecture 🚀 | Namaste JavaScript Ep. 16](https://www.youtube.com/watch?v=2WJL19wDH68)
+18. [TRUST ISSUES with setTimeout() | Namaste JavaScript Ep.17](https://www.youtube.com/watch?v=nqsPmuicJJc)
+19. [Higher-Order Functions ft. Functional Programming | Namaste JavaScript Ep. 18](https://www.youtube.com/watch?v=HkWxvB1RJq0)
+20. [map, filter & reduce 🙏 Namaste JavaScript Ep. 19 🔥](https://www.youtube.com/watch?v=zdp0zrpKzIE)
+21. [Callback Hell | Ep  01 Season 02 - Namaste JavaScript](https://www.youtube.com/watch?v=yEKtJGha3yM)
+22. [Promises | Ep 02  Season 02 - Namaste JavaScript](https://www.youtube.com/watch?v=ap-6PPAuK1Y)
+23. [Creating a Promise, Chaining & Error Handling | Ep 03 Season 02 Namaste JavaScript](https://www.youtube.com/watch?v=U74BJcr8NeQ)
+24. [async await | Namaste JavaScript - Season 02 - Ep 04](https://www.youtube.com/watch?v=6nv3qy3oNkc)
+25. [Promise APIs + Interview Questions 🔥 | S.02 Ep.05 - Namaste JavaScript  | all, allSettled, race, any](https://www.youtube.com/watch?v=DlTVt1rZjIo)
+26. [this keyword in JavaScript  🔥 |  Ep.06 - Namaste JavaScript Season 2 🙏](https://www.youtube.com/watch?v=9T4z98JcHR0)
+
+</details>
+
+## 2. Javascript Interview Questions and Preparation
+
+- **Creator:** Piyush Garg  
+- **Category:** Advanced JS & Interviews  
+- **Videos:** 10  
+- **Playlist URL:** https://www.youtube.com/playlist?list=PLinedj3B30sDi0keEOQU3n5p3Op28eN2e  
+- **Why:** Execution context, event loop, prototypes, build-your-own-Promise, HARD JS series.
+
+<details>
+<summary>Full video list (with direct links) — click to expand</summary>
+
+1. [JavaScript Global Execution Context Explained!](https://www.youtube.com/watch?v=gPKzwAORly8)
+2. [How Javascript Works? - Call Stack, Event Loop and Queues Explained](https://www.youtube.com/watch?v=fFd8OhrHfIM)
+3. [Objects in Javascript - Function Constructors and ES6 Class](https://www.youtube.com/watch?v=vxPOQPPsATQ)
+4. [Prototypes & Prototypal Inheritance Explained - Javascript Interview](https://www.youtube.com/watch?v=AOPmqw9scfc)
+5. [Build Your Own Promise](https://www.youtube.com/watch?v=IxOJgcvlHHc)
+6. [JavaScript Proxy and Reflect Objects](https://www.youtube.com/watch?v=TGGoiJBuv-Y)
+7. [JavaScript HARD Interview Questions | Part 1](https://www.youtube.com/watch?v=7_WxOdeCv9k)
+8. [Task Scheduler in JavaScript - HARD JS Interview Questions | Part 2](https://www.youtube.com/watch?v=-ZnBEWFkDOk)
+9. [Event Emitter in JS - HARD JS Interview Questions | Part 3](https://www.youtube.com/watch?v=Gz8NVkPxOiM)
+10. [Debounce and Throttle in Javascript](https://www.youtube.com/watch?v=3o47TTtF2u0)
+
+</details>
+
+## 3. Advance Javascript Concepts
+
+- **Creator:** Piyush Garg  
+- **Category:** Advanced JS & Interviews  
+- **Videos:** 8  
+- **Playlist URL:** https://www.youtube.com/playlist?list=PLinedj3B30sCZRV74kZrnOXU9zVdKY68w  
+- **Why:** Closures, currying, composition, IIFE, generators, promisification.
+
+<details>
+<summary>Full video list (with direct links) — click to expand</summary>
+
+1. [Promises in Javascript](https://www.youtube.com/watch?v=VLiE5tyfko4)
+2. [Closure in Javascript](https://www.youtube.com/watch?v=WxYmFqHrf5o)
+3. [Currying in Javascript | JS Interview Questions](https://www.youtube.com/watch?v=VK36OsyPeUw)
+4. [Composition in Javascript | Javascript Interview Questions](https://www.youtube.com/watch?v=DKce5yj2ADM)
+5. [Connect Bluetooth Devices using Javascript](https://www.youtube.com/watch?v=XWfkchrBztc)
+6. [What is IIFE in Javascript? Javascript Interview Questions](https://www.youtube.com/watch?v=UfaXa7kkJRo)
+7. [What are Generator Functions in Javascript? | Javascript Interview Questions](https://www.youtube.com/watch?v=xC6-kXz8D8I)
+8. [Promisification in JavaScript: Javascript Interview Questions](https://www.youtube.com/watch?v=rg2CwRwM13A)
+
+</details>
+
+## 4. Chai aur Typescript
+
+- **Creator:** Chai aur Code  
+- **Category:** TypeScript  
+- **Videos:** 16  
+- **Playlist URL:** https://www.youtube.com/playlist?list=PLu71SKxNbfoBkkr8lblqtsJvxrw3j1tWC  
+- **Why:** Types, generics, narrowing/guards, TS with React.
+
+<details>
+<summary>Full video list (with direct links) — click to expand</summary>
+
+1. [Crash course on Typescript with React](https://www.youtube.com/watch?v=-AXlZw6Gatw)
+2. [Type definations and Axios in typescript](https://www.youtube.com/watch?v=GTyKTyw2GhI)
+3. [Interface and Generics in Typescript](https://www.youtube.com/watch?v=vwtYHcRtvag)
+4. [OOP concepts in Typescript](https://www.youtube.com/watch?v=B_eCW0umzjA)
+5. [Array, enum and tuples in Typescript](https://www.youtube.com/watch?v=Ekkrf65uZL4)
+6. [Functions in Typescript](https://www.youtube.com/watch?v=hVMD8imCBrE)
+7. [Object discussion in Typescript](https://www.youtube.com/watch?v=aV0mlw1Hfh8)
+8. [Types and Interface in typescript](https://www.youtube.com/watch?v=kwcBi3S4bHU)
+9. [Type Assertion, Type Unknown and Type Never in Typescript](https://www.youtube.com/watch?v=npYs6HMBIG0)
+10. [Type Narrowing & Type Guards](https://www.youtube.com/watch?v=TdejZsExjws)
+11. [Understanding Unions & Any](https://www.youtube.com/watch?v=fFs17LZhicg)
+12. [Type Annotations and Inference in TypeScript](https://www.youtube.com/watch?v=mUz7nbbZJc0)
+13. [How to setup Typescript in project](https://www.youtube.com/watch?v=4O4Y1TJz3F0)
+14. [How Typescript works](https://www.youtube.com/watch?v=hvbXtB52x8s)
+15. [Introduction to Typescript](https://www.youtube.com/watch?v=COFQ-wrn9P4)
+16. [Chai aur Typescript Series Launch](https://www.youtube.com/watch?v=WLr4Yy2uZr4)
+
+</details>
+
+## 5. Frontend System Design | Chakde System Design 💪
 
 - **Creator:** Chirag Goel  
 - **Category:** Frontend System Design  
@@ -40,7 +156,7 @@ Watch order = numbering below. Total core videos: ~170 (some skim-only).
 
 </details>
 
-## 2. Frontend HLD / LLD Interviews
+## 6. Frontend HLD / LLD Interviews
 
 - **Creator:** Chirag Goel  
 - **Category:** Frontend System Design  
@@ -69,7 +185,7 @@ Watch order = numbering below. Total core videos: ~170 (some skim-only).
 
 </details>
 
-## 3. Mock Interviews
+## 7. Mock Interviews
 
 - **Creator:** Chirag Goel  
 - **Category:** Mock Interviews  
@@ -86,99 +202,6 @@ Watch order = numbering below. Total core videos: ~170 (some skim-only).
 4. [CodeSandbox Frontend System Design | Mock Interview | 💪Chakde System Design Ep. 12.1](https://www.youtube.com/watch?v=HnYduOVY470)
 5. [Design Whiteboard (Excalidraw, Figma, Draw.io) | HLD Mock Interview | 💪Chakde System Design Ep. 14](https://www.youtube.com/watch?v=1lNJVDfsTSo)
 6. [BookMyShow LLD | Mock Machine Coding Round | Interview Preparation | Chakde System Design 🚀 Ep. 16](https://www.youtube.com/watch?v=pBG3BAsWCug)
-
-</details>
-
-## 4. Front End Performance Optimization
-
-- **Creator:** Chirag Goel  
-- **Category:** Frontend Performance  
-- **Videos:** 3  
-- **Playlist URL:** https://www.youtube.com/playlist?list=PL4CFloQ4GGWJvm26wp-G8tZPH8ftc3XqV  
-- **Why:** Only 3 videos; cover network + asset optimization.
-
-<details>
-<summary>Full video list (with direct links) — click to expand</summary>
-
-1. [How to Optimize Network Performance for Web Apps?  | Frontend Interview | Chakde System Design  Ep.4](https://www.youtube.com/watch?v=XSVkWiW-t4k)
-2. [How to Optimize Assets Performance for Web Apps | Front End Interviews | Chakde System Design  Ep.5](https://www.youtube.com/watch?v=9JDlZxR8gVw)
-3. [You Don't Know Javascript Yet! Performance Optimization | Chakde System Design Ep. 11](https://www.youtube.com/watch?v=I1b2XF8UJBs)
-
-</details>
-
-## 5. Javascript Interview Questions and Preparation
-
-- **Creator:** Piyush Garg  
-- **Category:** Advanced JS & Interviews  
-- **Videos:** 10  
-- **Playlist URL:** https://www.youtube.com/playlist?list=PLinedj3B30sDi0keEOQU3n5p3Op28eN2e  
-- **Why:** Execution context, event loop, prototypes, build-your-own-Promise, HARD JS series.
-
-<details>
-<summary>Full video list (with direct links) — click to expand</summary>
-
-1. [JavaScript Global Execution Context Explained!](https://www.youtube.com/watch?v=gPKzwAORly8)
-2. [How Javascript Works? - Call Stack, Event Loop and Queues Explained](https://www.youtube.com/watch?v=fFd8OhrHfIM)
-3. [Objects in Javascript - Function Constructors and ES6 Class](https://www.youtube.com/watch?v=vxPOQPPsATQ)
-4. [Prototypes & Prototypal Inheritance Explained - Javascript Interview](https://www.youtube.com/watch?v=AOPmqw9scfc)
-5. [Build Your Own Promise](https://www.youtube.com/watch?v=IxOJgcvlHHc)
-6. [JavaScript Proxy and Reflect Objects](https://www.youtube.com/watch?v=TGGoiJBuv-Y)
-7. [JavaScript HARD Interview Questions | Part 1](https://www.youtube.com/watch?v=7_WxOdeCv9k)
-8. [Task Scheduler in JavaScript - HARD JS Interview Questions | Part 2](https://www.youtube.com/watch?v=-ZnBEWFkDOk)
-9. [Event Emitter in JS - HARD JS Interview Questions | Part 3](https://www.youtube.com/watch?v=Gz8NVkPxOiM)
-10. [Debounce and Throttle in Javascript](https://www.youtube.com/watch?v=3o47TTtF2u0)
-
-</details>
-
-## 6. Advance Javascript Concepts
-
-- **Creator:** Piyush Garg  
-- **Category:** Advanced JS & Interviews  
-- **Videos:** 8  
-- **Playlist URL:** https://www.youtube.com/playlist?list=PLinedj3B30sCZRV74kZrnOXU9zVdKY68w  
-- **Why:** Closures, currying, composition, IIFE, generators, promisification.
-
-<details>
-<summary>Full video list (with direct links) — click to expand</summary>
-
-1. [Promises in Javascript](https://www.youtube.com/watch?v=VLiE5tyfko4)
-2. [Closure in Javascript](https://www.youtube.com/watch?v=WxYmFqHrf5o)
-3. [Currying in Javascript | JS Interview Questions](https://www.youtube.com/watch?v=VK36OsyPeUw)
-4. [Composition in Javascript | Javascript Interview Questions](https://www.youtube.com/watch?v=DKce5yj2ADM)
-5. [Connect Bluetooth Devices using Javascript](https://www.youtube.com/watch?v=XWfkchrBztc)
-6. [What is IIFE in Javascript? Javascript Interview Questions](https://www.youtube.com/watch?v=UfaXa7kkJRo)
-7. [What are Generator Functions in Javascript? | Javascript Interview Questions](https://www.youtube.com/watch?v=xC6-kXz8D8I)
-8. [Promisification in JavaScript: Javascript Interview Questions](https://www.youtube.com/watch?v=rg2CwRwM13A)
-
-</details>
-
-## 7. Chai aur Typescript
-
-- **Creator:** Chai aur Code  
-- **Category:** TypeScript  
-- **Videos:** 16  
-- **Playlist URL:** https://www.youtube.com/playlist?list=PLu71SKxNbfoBkkr8lblqtsJvxrw3j1tWC  
-- **Why:** Types, generics, narrowing/guards, TS with React.
-
-<details>
-<summary>Full video list (with direct links) — click to expand</summary>
-
-1. [Crash course on Typescript with React](https://www.youtube.com/watch?v=-AXlZw6Gatw)
-2. [Type definations and Axios in typescript](https://www.youtube.com/watch?v=GTyKTyw2GhI)
-3. [Interface and Generics in Typescript](https://www.youtube.com/watch?v=vwtYHcRtvag)
-4. [OOP concepts in Typescript](https://www.youtube.com/watch?v=B_eCW0umzjA)
-5. [Array, enum and tuples in Typescript](https://www.youtube.com/watch?v=Ekkrf65uZL4)
-6. [Functions in Typescript](https://www.youtube.com/watch?v=hVMD8imCBrE)
-7. [Object discussion in Typescript](https://www.youtube.com/watch?v=aV0mlw1Hfh8)
-8. [Types and Interface in typescript](https://www.youtube.com/watch?v=kwcBi3S4bHU)
-9. [Type Assertion, Type Unknown and Type Never in Typescript](https://www.youtube.com/watch?v=npYs6HMBIG0)
-10. [Type Narrowing & Type Guards](https://www.youtube.com/watch?v=TdejZsExjws)
-11. [Understanding Unions & Any](https://www.youtube.com/watch?v=fFs17LZhicg)
-12. [Type Annotations and Inference in TypeScript](https://www.youtube.com/watch?v=mUz7nbbZJc0)
-13. [How to setup Typescript in project](https://www.youtube.com/watch?v=4O4Y1TJz3F0)
-14. [How Typescript works](https://www.youtube.com/watch?v=hvbXtB52x8s)
-15. [Introduction to Typescript](https://www.youtube.com/watch?v=COFQ-wrn9P4)
-16. [Chai aur Typescript Series Launch](https://www.youtube.com/watch?v=WLr4Yy2uZr4)
 
 </details>
 
@@ -231,6 +254,24 @@ Watch order = numbering below. Total core videos: ~170 (some skim-only).
 
 </details>
 
+## 4. Front End Performance Optimization
+
+- **Creator:** Chirag Goel  
+- **Category:** Frontend Performance  
+- **Videos:** 3  
+- **Playlist URL:** https://www.youtube.com/playlist?list=PL4CFloQ4GGWJvm26wp-G8tZPH8ftc3XqV  
+- **Why:** Only 3 videos; cover network + asset optimization.
+
+<details>
+<summary>Full video list (with direct links) — click to expand</summary>
+
+1. [How to Optimize Network Performance for Web Apps?  | Frontend Interview | Chakde System Design  Ep.4](https://www.youtube.com/watch?v=XSVkWiW-t4k)
+2. [How to Optimize Assets Performance for Web Apps | Front End Interviews | Chakde System Design  Ep.5](https://www.youtube.com/watch?v=9JDlZxR8gVw)
+3. [You Don't Know Javascript Yet! Performance Optimization | Chakde System Design Ep. 11](https://www.youtube.com/watch?v=I1b2XF8UJBs)
+
+</details>
+
+
 ## 9. Chai aur system design
 
 - **Creator:** Chai aur Code  
@@ -258,45 +299,7 @@ Watch order = numbering below. Total core videos: ~170 (some skim-only).
 
 </details>
 
-## 10. Namaste Javascript(S01+S02)
 
-- **Creator:** 6.1M  
-- **Category:** JS Internals (gap-fill)  
-- **Videos:** 26  
-- **Playlist URL:** https://www.youtube.com/playlist?list=PLxnjbfm5MCHFbRlyVCAqpJFdIzPN_IPID  
-- **Why:** Namaste JS S01+S02 — the foundation under everything else. Start here if fundamentals feel rusty.
-
-<details>
-<summary>Full video list (with direct links) — click to expand</summary>
-
-1. [Namaste JavaScript 🙏 Course - JS Video Tutorials by Akshay Saini](https://www.youtube.com/watch?v=pN6jk0uUrD8)
-2. [How JavaScript Works 🔥& Execution Context | Namaste JavaScript Ep.1](https://www.youtube.com/watch?v=ZvbzSrg0afE)
-3. [How JavaScript Code is executed? ❤️& Call Stack | Namaste JavaScript Ep. 2](https://www.youtube.com/watch?v=iLWTnMzWtj4)
-4. [Hoisting in JavaScript 🔥(variables & functions) | Namaste JavaScript Ep. 3](https://www.youtube.com/watch?v=Fnlnw8uY6jo)
-5. [How functions work in JS ❤️ & Variable Environment | Namaste JavaScript Ep. 4](https://www.youtube.com/watch?v=gSDncyuGw0s)
-6. [SHORTEST JS Program 🔥window & this keyword | Namaste JavaScript Ep. 5](https://www.youtube.com/watch?v=QCRpVw2KXf8)
-7. [undefined vs not defined in JS 🤔 | Namaste JavaScript Ep. 6](https://www.youtube.com/watch?v=B7iF6G3EyIk)
-8. [The Scope Chain, 🔥Scope & Lexical Environment | Namaste JavaScript Ep. 7](https://www.youtube.com/watch?v=uH-tVP8MUs8)
-9. [let & const in JS 🔥Temporal Dead Zone | | Namaste JavaScript Ep. 8](https://www.youtube.com/watch?v=BNC6slYCj50)
-10. [BLOCK SCOPE & Shadowing in JS 🔥| Namaste JavaScript 🙏 Ep. 9](https://www.youtube.com/watch?v=lW_erSjyMeM)
-11. [Closures in JS 🔥 | Namaste JavaScript Episode 10](https://www.youtube.com/watch?v=qikxEIxsXco)
-12. [setTimeout + Closures Interview Question 🔥 | Namaste 🙏 JavaScript Ep. 11](https://www.youtube.com/watch?v=eBTBG4nda2A)
-13. [CRAZY JS INTERVIEW 🤯ft. Closures | Namaste 🙏 JavaScript Ep. 12](https://www.youtube.com/watch?v=t1nFAMws5FI)
-14. [FIRST CLASS FUNCTIONS 🔥ft. Anonymous Functions | Namaste JavaScript Ep. 13](https://www.youtube.com/watch?v=SHINoHxvTso)
-15. [Callback Functions in JS ft. Event Listeners 🔥| Namaste JavaScript Ep. 14](https://www.youtube.com/watch?v=btj35dh3_U8)
-16. [Asynchronous JavaScript & EVENT LOOP from scratch 🔥 | Namaste JavaScript Ep.15](https://www.youtube.com/watch?v=8zKuNo4ay8E)
-17. [JS Engine EXPOSED 🔥 Google's V8 Architecture 🚀 | Namaste JavaScript Ep. 16](https://www.youtube.com/watch?v=2WJL19wDH68)
-18. [TRUST ISSUES with setTimeout() | Namaste JavaScript Ep.17](https://www.youtube.com/watch?v=nqsPmuicJJc)
-19. [Higher-Order Functions ft. Functional Programming | Namaste JavaScript Ep. 18](https://www.youtube.com/watch?v=HkWxvB1RJq0)
-20. [map, filter & reduce 🙏 Namaste JavaScript Ep. 19 🔥](https://www.youtube.com/watch?v=zdp0zrpKzIE)
-21. [Callback Hell | Ep  01 Season 02 - Namaste JavaScript](https://www.youtube.com/watch?v=yEKtJGha3yM)
-22. [Promises | Ep 02  Season 02 - Namaste JavaScript](https://www.youtube.com/watch?v=ap-6PPAuK1Y)
-23. [Creating a Promise, Chaining & Error Handling | Ep 03 Season 02 Namaste JavaScript](https://www.youtube.com/watch?v=U74BJcr8NeQ)
-24. [async await | Namaste JavaScript - Season 02 - Ep 04](https://www.youtube.com/watch?v=6nv3qy3oNkc)
-25. [Promise APIs + Interview Questions 🔥 | S.02 Ep.05 - Namaste JavaScript  | all, allSettled, race, any](https://www.youtube.com/watch?v=DlTVt1rZjIo)
-26. [this keyword in JavaScript  🔥 |  Ep.06 - Namaste JavaScript Season 2 🙏](https://www.youtube.com/watch?v=9T4z98JcHR0)
-
-</details>
 
 ## Supporting playlists (after the Top 10)
 
