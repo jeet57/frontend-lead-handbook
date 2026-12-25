@@ -254,7 +254,7 @@ Watch order = numbering below. Total core videos: ~170 (some skim-only).
 
 </details>
 
-## 4. Front End Performance Optimization
+## 9. Front End Performance Optimization
 
 - **Creator:** Chirag Goel  
 - **Category:** Frontend Performance  
@@ -272,7 +272,7 @@ Watch order = numbering below. Total core videos: ~170 (some skim-only).
 </details>
 
 
-## 9. Chai aur system design
+## 10. Chai aur system design
 
 - **Creator:** Chai aur Code  
 - **Category:** Frontend System Design  
